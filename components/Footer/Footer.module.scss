@@ -1,0 +1,18 @@
+@use "@/styles/theme" as theme;
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 16px;
+  background: theme.color("primary");
+  color: theme.color("background");
+  font-size: 0.875rem;
+  margin-top: auto;
+}
+
+.loggedAs {
+  color: theme.color("border");
+  font-style: italic;
+}

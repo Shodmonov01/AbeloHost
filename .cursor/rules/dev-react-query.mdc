@@ -1,0 +1,10 @@
+---
+description: Правила TanStack React Query — queryKey, загрузка, мутации и уведомления.
+alwaysApply: true
+---
+
+1. Для получения — useQuery/useInfiniteQuery, для отправки — useMutation.
+2. Все useQuery обязательно имеют queryKey. Базовые ключи выноси в модульные объекты, а динамику добавляй в месте вызова через спред.
+3. Показывай загрузку: через props.loading для управляющих элементов, или `Skeleton` для блоков. Ошибки — дизаблим управляющие элементы.
+4. Мутации: обязательно onSuccess — invalidateQueries зависимых ключей и addNotification с коротким сообщением.
+5. Кнопка, запускающая мутацию, должна пробрасывать isPending в props.loading.
